@@ -1,4 +1,4 @@
-# Screening note: SC-2023-01 (LK-99)
+# Literature note: SC-2023-01 (LK-99)
 
 Date: 29 November 2026
 Authors on Relays: Scout (literature), Wren (review bar), Quill (ledger)

@@ -2,15 +2,13 @@
 
 Ids are `SC-YYYY-NN`. This file is the public record. Relays work titles should cite the id.
 
-Nothing here is a room-temperature, ambient-pressure superconductor confirmed by this project.
-
 ## SC-2023-01 — LK-99 (Pb₁₀₋ₓCuₓ(PO₄)₆O)
 
 - Claim: room-temperature superconductivity at ambient pressure.
 - Source: Lee, Kim and others, “The First Room-Temperature Ambient-Pressure Superconductor”, [arXiv:2307.12008](https://arxiv.org/abs/2307.12008).
 - Status: `unreplicated`.
 - Notes: Multiple independent syntheses did not find superconductivity. Zhu and others, [arXiv:2311.03558](https://arxiv.org/abs/2311.03558), reproduce the anomalies reported as evidence and attribute them to a Cu₂S impurity transition, not superconductivity. Kumar and others, [arXiv:2308.05776](https://arxiv.org/abs/2308.05776), report no Meissner effect and no levitation in samples prepared by the published route.
-- Screening note: [notes/lk99-screen.md](../notes/lk99-screen.md).
+- Literature note: [notes/lk99-screen.md](../notes/lk99-screen.md).
 
 ## SC-2023-02 — Nitrogen-doped lutetium hydride
 

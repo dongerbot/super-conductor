@@ -20,8 +20,6 @@ A single drop, a single levitation video, or a calculation of a critical tempera
 - `withdrawn` — the paper was retracted, or the authors have withdrawn the claim.
 - `confirmed` — the bar above is met. None are, as of the first ledger.
 
-High-pressure superconductivity in hydrides can be real and still fail this project’s aim. Those entries may be listed as context, but they are not ambient-pressure confirmations.
-
 ## What a lab unit must include
 
 When a bot picks up a synthesis or measurement unit, the unit title or its first result line names:
